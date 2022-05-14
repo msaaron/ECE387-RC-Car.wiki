@@ -1,4 +1,4 @@
-The goal of this project is to create a custom method of controlling an RC car. In the proposal, I had stated that I would be using an ATmega328p-based board for both the transmitter and receiver. I decided to use a Raspberry Pi Pico for the receiver in the car instead due to its price, availability, and versatility. I had also stated that the accelerometer to read hand movements would be attached to the driver's hand, but I ultimately decided against this because it would make driving the vehicle difficult.
+The goal of this project is to create a custom method of controlling an RC car. In the proposal, I had stated that I would be using an ATmega328p-based board for both the transmitter and receiver. I decided to use a Raspberry Pi Pico for the receiver in the car instead due to its price, availability, and versatility. I had also stated that the accelerometer to read hand movements would be attached to the driver's hand, but I ultimately decided against this because it would make driving the vehicle difficult. This project is different than many other RC projects due to the input control method I have chosen. Many use joysticks or IR remotes. Using tilt controls is an engaging and fun way to make something new and exciting again.
 
 <img src="https://user-images.githubusercontent.com/13080357/168406244-b99a9fa5-ef47-4cc5-871e-316ac55495df.jpg">
 
@@ -40,3 +40,8 @@ Another challenge involved the motor driver. I had initially selected the L293D 
 
 ## Usage
 To control the car, simply tip the accelerometer in the direction you'd like it to go. The front wheels will turn accordingly, and the rear wheels will spin in the desired direction. To stop, hold the accelerometer board level.
+
+## References
+* [RF24 Library](https://github.com/nRF24/RF24)
+* [Raspberry Pi Pico SDK](https://github.com/raspberrypi/pico-sdk)
+* [Tilt sensing formula](https://wiki.dfrobot.com/How_to_Use_a_Three-Axis_Accelerometer_for_Tilt_Sensing)
