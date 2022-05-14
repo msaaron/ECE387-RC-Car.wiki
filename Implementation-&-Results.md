@@ -41,6 +41,9 @@ Another challenge involved the motor driver. I had initially selected the L293D 
 ## Usage
 To control the car, simply tip the accelerometer in the direction you'd like it to go. The front wheels will turn accordingly, and the rear wheels will spin in the desired direction. To stop, hold the accelerometer board level.
 
+## Results
+Overall, the implementation of this project was fairly successful. The response time isn't the best, and the motor driver tends to heat up after a while, but the concept was successfully executed. The driver is able to control the car using tilt gestures and no additional input.
+
 ## References
 * [RF24 Library](https://github.com/nRF24/RF24)
 * [Raspberry Pi Pico SDK](https://github.com/raspberrypi/pico-sdk)
