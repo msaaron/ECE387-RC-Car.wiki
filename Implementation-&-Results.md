@@ -3,7 +3,7 @@ The goal of this project is to create a custom method of controlling an RC car. 
 <img src="https://user-images.githubusercontent.com/13080357/168406244-b99a9fa5-ef47-4cc5-871e-316ac55495df.jpg">
 
 ## Demonstration
-The demonstration video can be found here: 
+The demonstration video can be found here: https://youtu.be/R_OJHGi5Ao4
 
 ## Hardware Design
 ### Car
